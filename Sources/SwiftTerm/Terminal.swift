@@ -4989,7 +4989,7 @@ open class Terminal {
             updateRange (0)
         case 2:
             eraseEntireDisplay ()
-            clearAllKittyImages()
+            clearKittyImagesOnScreen()
         case 3:
             // Clear scrollback (everything not in viewport)
             let scrollBackSize = buffer.lines.count - rows
